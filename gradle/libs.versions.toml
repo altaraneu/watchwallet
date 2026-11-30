@@ -42,7 +42,7 @@ kotlinxCollectionsImmutable = "0.4.0"
 bignum = "0.3.10"
 
 # Networking
-ktor = "3.6.1"
+ktor = "3.6.2"
 coil = "3.6.3"
 
 # Crypto
