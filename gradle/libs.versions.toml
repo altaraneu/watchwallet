@@ -17,12 +17,12 @@ targetSdk = "37"
 minSdk = "26"
 
 # AndroidX (Android-only)
-androidxCore = "1.19.1"
+androidxCore = "1.20.0"
 androidxAppcompat = "1.8.0"
 androidxActivity = "1.13.0"
 androidxSplashscreen = "1.2.0"
 androidxWork = "2.12.0"
-androidxBiometric = "1.1.0"
+androidxBiometric = "1.4.0"
 androidxGlance = "1.2.0"
 androidxCamera = "1.6.2"
 
