@@ -43,7 +43,7 @@ bignum = "0.3.10"
 
 # Networking
 ktor = "3.6.1"
-coil = "3.6.3"
+coil = "3.7.0"
 
 # Crypto
 bitcoinKmp = "0.32.0"
